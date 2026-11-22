@@ -1,12 +1,68 @@
 {
   "version": 2,
   "skills": {
+    "anything2explainer": {
+      "source": "Vincentwei1021/anything2explainer",
+      "commit": "dc2186667b2a7c4722f6a42bb0abd0ae18db0ec9",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "35d6724aa30995f47a3f86655efa5cf96176f4cbd6a0e67152cf0df8fb9a4db7"
+    },
+    "business-motion-film": {
+      "source": "echris6/motion-video-kit",
+      "commit": "e4b1c0004080fe6a0deb883631bad5eba1e5f339",
+      "sourceType": "github",
+      "skillPath": "business-motion-film/SKILL.md",
+      "computedHash": "c73d3ee5b03dc7a5f7521c35cf51510a7c18b33f0f0f9aa089c88099b29d47e2"
+    },
+    "ffmpeg-skill": {
+      "source": "kajisho5/ffmpeg-skill",
+      "commit": "9ce9042e5d8118a7723cc6d10b1cedcbac51ef9c",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "d6e2d40c05abd53ce4339e69f57f5681c3ca7ba83c7240396c260a75b62b4687"
+    },
     "find-skills": {
       "source": "vercel-labs/skills",
       "commit": "57217cf86ba38148a57af9e90d14a4c049558330",
       "sourceType": "github",
       "skillPath": "skills/find-skills/SKILL.md",
       "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f"
+    },
+    "huashu-motion": {
+      "source": "alchaincyf/huashu-motion",
+      "commit": "0a6157d9cd7556347d67bf8f70ebde8a1594fc07",
+      "sourceType": "github",
+      "skillPath": "skills/huashu-motion/SKILL.md",
+      "computedHash": "ab70d2635dbfcf315a6ab27c67fd7de383608893d11fdc9cd6d691f979a4f3c9"
+    },
+    "lemo-opuscar": {
+      "source": "lemomo-ai/lemo-opuscar",
+      "commit": "f9e204293930952b61ba921cd8944d05f121beee",
+      "sourceType": "github",
+      "skillPath": "plugin/skills/lemo-opuscar/SKILL.md",
+      "computedHash": "5bacd1b5b158501bae3cd00d1492a9bd9437c45096c6a5d21235f3b767520835"
+    },
+    "motionmaxxing": {
+      "source": "Tejashmakwana/motionmaxxing",
+      "commit": "8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "7b72654564c77dc2c0faee415835589529bc38aa6ae0d9e1100a51fed2c26d3e"
+    },
+    "openfilm": {
+      "source": "openfilm/openfilm",
+      "commit": "a1b8d751f8979f0175902ddf113e5e14c5ea71c8",
+      "sourceType": "github",
+      "skillPath": "skills/openfilm/SKILL.md",
+      "computedHash": "11849765a5732cb67fa73f1ae58380102d96b84a265c1d4f65a411d5d45a84ff"
+    },
+    "video-talkcraft": {
+      "source": "Vincentwei1021/video-talkcraft",
+      "commit": "8ec0f3740868c8cb14e137c19b481d41bb034ea8",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "70fad7a88aecccff2936ebee226131e95bf7099b71ea51db646f94d12e08fc70"
     }
   }
 }
