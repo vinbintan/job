@@ -11,7 +11,7 @@ On quiet pages, check aligned 1440 × 900 screens, including the last partial sc
 
 For photographs, write `data-source` and `data-subject` on the image. For a picture of an attachment and its companion screen, put `data-subject` on the bought part, so the phone crop checks that part. Sources include `client`, `commissioned`, `phone`, `supplier`, `illustration`, a library id or `stand-in`; a picture rendered in code (a 3D still, a product render) takes `data-source="render"`, so the photograph checks leave it out. Keep one picture language across the page (photographs or drawings, never both) and use real logos.
 
-## Stock first, then Flux
+## Stock first, then Google Flow
 
 The library images are not shipped in this copy (65 MB). `photos.mjs fetch` downloads Unsplash library frames from the network. A Commons frame that fails to fetch is replaced through `photos.mjs search`, which finds CC0 and public domain files.
 
@@ -19,7 +19,7 @@ Order for a missing picture:
 
 1. Client files.
 2. Free stock: the library and live search above. Other stock only when its licence allows commercial use; record the source and licence. Unclear licence means do not use it.
-3. No fitting stock: generate it with Flux in the browser (built-in browser or Claude in Chrome, on the user's signed-in account). If you don't know which Flux service the user uses, or there is no browser, ask. Don't switch to another generator or a paid plan on your own. Check that the service and Flux version allow commercial use. Put no private client data in the prompt. Look at the result at full size, save it beside the page, mark it `data-source="stand-in"` and list it in the report as generated, with its prompt.
+3. No fitting stock: generate it in Google Flow (flow.google) in the built-in browser, under the user's own Google account. If Flow shows a sign-in page, open it, ask the user to sign in themselves and continue after that; never type their password. With no browser available, say so and ask for access. Generation may spend the account's credits: make only the pictures the page needs, and don't buy credits, change the plan or switch to another generator on your own. Put no private client data in the prompt. Look at the result at full size, save it beside the page, mark it `data-source="stand-in"` and list it in the report as generated, with its prompt.
 
 A generated picture follows the same rules as a stand-in: never shown as the client's product, room, work or people.
 
