@@ -57,7 +57,7 @@ Link `font.css` and keep `OFL.txt`. Set real words. Adjust width and breaks befo
 
 Use space. Skip decorative rules, invented marks, routine arrows, repeated giant names, accent italics, 01/02, eyebrows, uppercase mono labels, card trios, badges and glow. Serif for supplied identity or request only.
 
-Use original or licensed assets. Take color from material or light. Reserve cream for visible surfaces. Avoid preset purple and neon. Use one-color icons. Match photo lighting. Keep illustration separate. Label samples and proposals. Never invent claims, commands, terms, features or success.
+Use original or licensed assets. No client picture: free stock first, then Flux in the browser ([order and limits](references/photos.md#stock-first-then-flux)). Take color from material or light. Reserve cream for visible surfaces. Avoid preset purple and neon. Use one-color icons. Match photo lighting. Keep illustration separate. Label samples and proposals. Never invent claims, commands, terms, features or success.
 
 ```sh
 node "<skill>/scripts/look.mjs" index.html --kind <kind>

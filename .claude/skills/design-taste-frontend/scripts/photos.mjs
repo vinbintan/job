@@ -1207,10 +1207,10 @@ async function fetchCmd() {
     const isHero = hero.has(id);
     let files = [], names = [], srcName, srcW;
     try {
-      if (p.files && byId.get(id) === p) {
+      // library images are not shipped in this copy: a frame with no file on disk is downloaded instead
+      if (p.files && byId.get(id) === p && p.files.some((f) => fs.existsSync(libFile(f)))) {
         // a file of the library (a shipped frame only, never a found.json entry): copied, no download. The hero gets every size, any other photograph its 1200 (and the largest with --big)
         const have = p.files.filter((f) => fs.existsSync(libFile(f)));
-        if (!have.length) throw new Error('its files are missing from assets/photos/img');
         let use = isHero ? have : have.filter((f) => f.w <= 1280);
         if (!use.length) use = [have[0]];
         if (bigger.has(id) && !isHero) use = [...use, have.at(-1)];
